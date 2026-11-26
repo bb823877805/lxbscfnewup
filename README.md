@@ -10,7 +10,7 @@
 > 5. 返回 **部署** → 对最新一次部署点 **重试部署**，让新日期生效
 >
 > **Worker 部署：**
-> 1. 登录 [Cloudflare 控制台](https://dash.cloudflare.com/)
+> 1. 登录 [Cloudflare 控制台](https://dash.cloudflare.com/)   
 > 2. 进入 **Workers 和 Pages** → 选择你的 Worker
 > 3. 点击 **设置** → **运行时**
 > 4. 找到 **兼容性日期**，选择 `2026-01-20`，点击 **保存**
